@@ -1,0 +1,31 @@
+
+# Local database credentials
+/config/database.php
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Database backups
+*.sql
+*.sqlite
+*.db

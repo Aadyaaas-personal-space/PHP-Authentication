@@ -1,0 +1,66 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #e8f4ff, #ffffff);
+    padding: 50px 0;
+}
+
+.hero-card {
+    background: white;
+    border-radius: 20px;
+    padding: 45px 25px;
+    max-width: 400px;
+    margin: auto;
+}
+
+/* About Section */
+.about-card {
+    background: #eaf4ff;
+    border-radius: 18px;
+    padding: 40px 25px;
+}
+
+/* Service Cards */
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 40px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+}
